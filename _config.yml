@@ -1,0 +1,4 @@
+# GitHub Pages builds this repository with Jekyll. Keep the repository's
+# own working notes off the published site.
+exclude:
+  - tasks
